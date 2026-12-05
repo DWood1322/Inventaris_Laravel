@@ -19,6 +19,3 @@ Laravel, PHP, SQLite, Blade, Bootstrap 5
 
 Akun demo (lokal): admin@example.com / password
 
-## Anggota
-- (isi nama dan NIM)
-- (isi nama dan NIM)
